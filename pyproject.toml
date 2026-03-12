@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=45", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "discord-podcast-studio"
+version = "1.0.0"
+description = "Professional podcast studio with Y2K aesthetic"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "OddBoyVex", email = "your-email@example.com"}
+]
+keywords = ["podcast", "discord", "webrtc", "y2k", "audio"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Topic :: Multimedia :: Sound/Audio",
+]
+
+[project.urls]
+Homepage = "https://github.com/OddBoyVex/discord-podcast-studio"
+Repository = "https://github.com/OddBoyVex/discord-podcast-studio.git"
+Issues = "https://github.com/OddBoyVex/discord-podcast-studio/issues"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+addopts = "-v --tb=short"
+
+[tool.black]
+line-length = 127
+target-version = ['py39']
+
+[tool.isort]
+profile = "black"
+line_length = 127
