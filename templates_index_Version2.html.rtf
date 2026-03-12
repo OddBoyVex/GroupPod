@@ -1,0 +1,444 @@
+{\rtf1\ansi\deff0\nouicompat{\fonttbl{\f0\fnil\fcharset0 Courier New;}{\f1\fnil\fcharset238 Courier New;}{\f2\fnil Courier New;}}
+{\*\generator Riched20 10.0.19041}\viewkind4\uc1 
+\pard\f0\fs22\lang1033 <!DOCTYPE html>\par
+<html lang="en">\par
+<head>\par
+    <meta charset="UTF-8">\par
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">\par
+    <meta name="description" content="Discord Podcast Studio - Y2K Aesthetic Professional Podcast Production Platform">\par
+    <meta name="theme-color" content="#00FF00">\par
+    <meta name="author" content="OddBoyVex">\par
+    <meta name="keywords" content="podcast, discord, webrtc, y2k, audio, recording, streaming, clips, social media">\par
+    \par
+    <title>\'f0\f1\u376?\'8e\f0\'99\'ef\'b8\'8f DISCORD PODCAST STUDIO - Y2K EDITION \'f0\f1\u376?\'8e\f0\'99\'ef\'b8\'8f</title>\par
+    \par
+    <!-- Y2K Themed Stylesheets -->\par
+    <link rel="stylesheet" href="\{\{ url_for('static', filename='css/y2k-theme.css') \}\}">\par
+    <link rel="stylesheet" href="\{\{ url_for('static', filename='css/mobile.css') \}\}">\par
+    \par
+    <!-- Favicon -->\par
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='75' font-size='75' fill='%2300FF00'>\'f0\f1\u376?\'8e\f0\'99\'ef\'b8\'8f</text></svg>">\par
+    \par
+    <!-- Google Fonts - Retro Y2K Fonts -->\par
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">\par
+    \par
+    <style>\par
+        /* Y2K Retro Font Overrides */\par
+        .navbar h1,\par
+        .section h2,\par
+        .card h3,\par
+        .btn \{\par
+            font-family: 'Orbitron', monospace;\par
+        \}\par
+        \par
+        body, \par
+        input, \par
+        select, \par
+        textarea,\par
+        p,\par
+        li,\par
+        span \{\par
+            font-family: 'Courier Prime', monospace;\par
+        \}\par
+    </style>\par
+</head>\par
+<body>\par
+    <!-- ============================================\par
+         NAVIGATION BAR - Y2K STYLE\par
+         ============================================ -->\par
+    <nav class="navbar">\par
+        <h1>\'f0\f1\u376?\'8e\f0\'99\'ef\'b8\'8f PODCAST STUDIO Y2K \'f0\f1\u376?\'8e\f0\'99\'ef\'b8\'8f</h1>\par
+        <div id="user-info">\par
+            <span id="user-name">Not Logged In</span>\par
+        </div>\par
+    </nav>\par
+\par
+    <!-- ============================================\par
+         MAIN CONTAINER\par
+         ============================================ -->\par
+    <div class="container">\par
+        \par
+        <!-- ============================================\par
+             SECTION 1: AUTHENTICATION\par
+             ============================================ -->\par
+        <section id="auth-section" class="section">\par
+            <h2>\'e2\f1\'9a\f0\'a1 CONNECT YOUR DISCORD \'e2\f1\'9a\f0\'a1</h2>\par
+            <p style="color: #00FFFF; margin-bottom: 2rem; font-size: 1.1rem; text-align: center;">\par
+                \'f0\f1\u376?\u338?\u376? Enter the MATRIX and start podcasting like it's 1999! \f0\'f0\f1\u376?\u338?\u376?\par
+            </p>\par
+            <p style="color: #FFFF00; margin-bottom: 2rem; text-align: center;">\par
+                Professional podcast tools with early 2000s aesthetic\par
+            </p>\par
+            <button id="discord-login-btn" class="btn btn-primary" style="margin: 0 auto; display: block;">\par
+                \f0\'f0\f1\u376?\'8e\f0\'ae LOGIN WITH DISCORD \'f0\f1\u376?\'8e\f0\'ae\par
+            </button>\par
+            <div style="margin-top: 2rem; padding: 1.5rem; background: rgba(0, 255, 0, 0.1); border-radius: 8px; border: 2px dashed #00FF00;">\par
+                <h3 style="color: #00FF00; text-align: center; text-transform: uppercase;">\'e2\f1\u339?\f0\'a8 Features \'e2\f1\u339?\f0\'a8</h3>\par
+                <ul style="color: #00FFFF; line-height: 2; list-style: none;">\par
+                    <li>\'f0\f1\u376?\'8e\f0\'99\'ef\'b8\'8f Real-time WebRTC recording from Discord</li>\par
+                    <li>\'f0\f1\u376?\'8e\f0\'ac Professional scene editing with overlays</li>\par
+                    <li>\'f0\f1\u376?\f0\'a4\f2\endash  AI-powered transcription</li>\par
+                    <li>\f0\'e2\f1\u339?\'82\f0\'ef\'b8\'8f Automatic highlight clip generation</li>\par
+                    <li>\'f0\f1\u376?\ldblquote\f0\'a4 Multi-platform social media distribution</li>\par
+                    <li>\'f0\f1\u376?\ldblquote\'8a Real-time analytics dashboard</li>\par
+                    <li>\f0\'f0\f1\u376?\ldblquote\f0\'b1 Mobile-responsive design</li>\par
+                    <li>\'f0\f1\u376?\rquote\'9a Early 2000s Y2K aesthetic</li>\par
+                </ul>\par
+            </div>\par
+        </section>\par
+\par
+        <!-- ============================================\par
+             SECTION 2: DASHBOARD\par
+             ============================================ -->\par
+        <section id="dashboard-section" class="section hidden">\par
+            <h2>\f0\'f0\f1\u376?\'9a\f0\'80 PODCAST MISSION CONTROL \'f0\f1\u376?\'9a\f0\'80</h2>\par
+            <p style="color: #00FFFF; margin-bottom: 1.5rem;">Welcome back! Ready to create something amazing?</p>\par
+            \par
+            <div class="grid">\par
+                <!-- Card 1: Create New Podcast -->\par
+                <div class="card">\par
+                    <h3>\'f0\f1\u376?\ldblquote\f0\'a1 LAUNCH NEW PODCAST</h3>\par
+                    <form id="podcast-form">\par
+                        <input \par
+                            type="text" \par
+                            id="podcast-title" \par
+                            placeholder="> ENTER PODCAST NAME" \par
+                            required\par
+                            style="margin-bottom: 0.5rem;"\par
+                        >\par
+                        <select id="server-select" required style="margin-bottom: 0.5rem;">\par
+                            <option value="">\'e2\'ac\f2\'87\f0\'ef\'b8\'8f SELECT DISCORD SERVER \'e2\'ac\f2\'87\f0\'ef\'b8\'8f</option>\par
+                        </select>\par
+                        <select id="channel-select" required style="margin-bottom: 0.5rem;">\par
+                            <option value="">\'e2\'ac\f2\'87\f0\'ef\'b8\'8f SELECT VOICE CHANNEL \'e2\'ac\f2\'87\f0\'ef\'b8\'8f</option>\par
+                        </select>\par
+                        <button type="submit" class="btn btn-success" style="width: 100%;">\par
+                            \'e2\f2\endash\f0\'b6\'ef\'b8\'8f START RECORDING \'e2\f2\endash\f0\'b6\'ef\'b8\'8f\par
+                        </button>\par
+                    </form>\par
+                </div>\par
+\par
+                <!-- Card 2: Active Sessions -->\par
+                <div class="card">\par
+                    <h3>\'f0\f1\u376?\ldblquote\'8a ACTIVE SESSIONS</h3>\par
+                    <div id="active-sessions" style="max-height: 250px; overflow-y: auto;">\par
+                        <p style="color: #FFFF00; text-align: center;">\par
+                            \f0\'f0\f1\u376?\ldblquote\f0\'a1 No active sessions\par
+                        </p>\par
+                    </div>\par
+                </div>\par
+\par
+                <!-- Card 3: Recent Episodes -->\par
+                <div class="card">\par
+                    <h3>\'f0\f1\u376?\'8e\f0\'ac RECENT EPISODES</h3>\par
+                    <div id="recent-episodes" style="max-height: 250px; overflow-y: auto;">\par
+                        <p style="color: #FFFF00; text-align: center;">\par
+                            \'f0\f1\u376?\'8e\f0\'99\'ef\'b8\'8f No episodes yet!\par
+                        </p>\par
+                    </div>\par
+                </div>\par
+            </div>\par
+        </section>\par
+\par
+        <!-- ============================================\par
+             SECTION 3: RECORDING IN PROGRESS\par
+             ============================================ -->\par
+        <section id="recording-section" class="section hidden">\par
+            <h2>\'f0\f1\u376?\'8e\f0\'ac RECORDING IN PROGRESS \'f0\f1\u376?\'8e\f0\'ac</h2>\par
+            \par
+            <div style="display: grid; grid-template-columns: 1fr auto; gap: 2rem; margin-bottom: 2rem; align-items: start;">\par
+                <!-- Participant List -->\par
+                <div style="\par
+                    background: rgba(0, 0, 0, 0.8);\par
+                    border: 2px solid #FF00FF;\par
+                    padding: 1rem;\par
+                    border-radius: 8px;\par
+                    box-shadow: 0 0 20px #FF00FF;\par
+                    max-height: 400px;\par
+                    overflow-y: auto;\par
+                ">\par
+                    <h3 style="color: #00FF00; margin-bottom: 1rem; text-transform: uppercase;">\par
+                        \'f0\f1\u376?\lquote\f0\'a5 PARTICIPANTS ONLINE\par
+                    </h3>\par
+                    <div id="participants-list" style="color: #00FF00;">\par
+                        <p style="text-align: center; color: #FFFF00;">\'e2\'8f\'b3 Waiting for participants...</p>\par
+                    </div>\par
+                </div>\par
+\par
+                <!-- Recording Stats -->\par
+                <div style="\par
+                    background: rgba(0, 0, 0, 0.8);\par
+                    border: 2px solid #00FF00;\par
+                    padding: 1.5rem;\par
+                    border-radius: 8px;\par
+                    box-shadow: 0 0 20px #00FF00;\par
+                    min-width: 250px;\par
+                ">\par
+                    <h3 style="color: #00FF00; margin-bottom: 1rem; text-transform: uppercase;">\par
+                        \'f0\f1\u376?\ldblquote\u710? LIVE STATS\par
+                    </h3>\par
+                    <div id="recording-stats" style="color: #00FFFF; font-family: 'Courier New', monospace; line-height: 1.8;">\par
+                        <p>\f0\'e2\'8f\'b1\'ef\'b8\'8f DURATION:</p>\par
+                        <p style="font-size: 1.5rem; color: #00FF00; text-shadow: 0 0 10px #00FF00; margin-left: 1rem;">\par
+                            <span id="stat-duration">00:00:00</span>\par
+                        </p>\par
+                        \par
+                        <p style="margin-top: 1rem;">\'f0\f1\u376?\'8e\f0\'a4 PARTICIPANTS: <span id="stat-participants">0</span></p>\par
+                        <p>\'f0\f1\u376?\ldblquote\'8a BITRATE: <span id="stat-bitrate">0 kbps</span></p>\par
+                        <p>\f0\'f0\f1\u376?\'8e\f0\'af QUALITY: <span id="stat-quality">--</span></p>\par
+                    </div>\par
+                </div>\par
+            </div>\par
+\par
+            <!-- Video Grid -->\par
+            <div id="video-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem; margin-bottom: 2rem;">\par
+                <!-- Videos will be added here dynamically -->\par
+            </div>\par
+\par
+            <!-- Recording Controls -->\par
+            <div class="controls">\par
+                <button id="pause-recording-btn" class="btn btn-secondary">\par
+                    \'e2\'8f\'b8\'ef\'b8\'8f PAUSE RECORDING \'e2\'8f\'b8\'ef\'b8\'8f\par
+                </button>\par
+                <button id="stop-recording-btn" class="btn btn-danger">\par
+                    \'e2\'8f\'b9\'ef\'b8\'8f STOP RECORDING \'e2\'8f\'b9\'ef\'b8\'8f\par
+                </button>\par
+            </div>\par
+        </section>\par
+\par
+        <!-- ============================================\par
+             SECTION 4: SCENE EDITOR\par
+             ============================================ -->\par
+        <section id="scene-editor-section" class="section hidden">\par
+            <h2>\'f0\f1\u376?\'8e\f0\'a8 SCENE EDITOR - DESIGN YOUR MASTERPIECE \'f0\f1\u376?\'8e\f0\'a8</h2>\par
+            <p style="color: #00FFFF; margin-bottom: 1rem;">Create professional scenes with custom overlays and effects</p>\par
+            \par
+            <div class="scene-editor">\par
+                <!-- Toolbar -->\par
+                <div class="scene-toolbar">\par
+                    <button id="add-scene-btn" class="btn btn-primary">\par
+                        \'e2\f1\'9e\f2\bullet  ADD SCENE\par
+                    </button>\par
+                    <button id="add-overlay-text-btn" class="btn btn-secondary">\par
+                        \f0\'f0\f1\u376?\ldblquote\f0\'9d TEXT OVERLAY\par
+                    </button>\par
+                    <button id="add-overlay-image-btn" class="btn btn-secondary">\par
+                        \'f0\f1\u376?\f2\endash\f0\'bc\'ef\'b8\'8f IMAGE OVERLAY\par
+                    </button>\par
+                    <button id="delete-overlay-btn" class="btn btn-danger" disabled>\par
+                        \'f0\f1\u376?\f2\emdash\lquote\f0\'ef\'b8\'8f DELETE OVERLAY\par
+                    </button>\par
+                    <button id="clear-scene-btn" class="btn btn-danger">\par
+                        \'f0\f1\u376?\rdblquote\'84 CLEAR SCENE\par
+                    </button>\par
+                </div>\par
+\par
+                <!-- Main Editor Area -->\par
+                <div class="scene-editor-main">\par
+                    <!-- Scene List Panel -->\par
+                    <div class="scene-list">\par
+                        <h3>\f0\'f0\f1\u376?\ldblquote\'8b SCENES</h3>\par
+                        <ul id="scene-list">\par
+                            <li style="color: #FFFF00; padding: 1rem; text-align: center;">No scenes yet</li>\par
+                        </ul>\par
+                    </div>\par
+\par
+                    <!-- Canvas Area -->\par
+                    <div class="canvas-area">\par
+                        <canvas id="scene-canvas" width="1920" height="1080" style="background: #000000;"></canvas>\par
+                        <div id="overlay-layer"></div>\par
+                    </div>\par
+\par
+                    <!-- Properties Panel -->\par
+                    <div class="properties-panel">\par
+                        <h3>\f0\'e2\f1\'9a\f0\'99\'ef\'b8\'8f PROPERTIES</h3>\par
+                        <div id="properties-content">\par
+                            <p style="color: #00FF00; text-align: center;">\par
+                                \'f0\f1\u376?\ldblquote\u338? Select an overlay to edit\par
+                            </p>\par
+                        </div>\par
+                    </div>\par
+                </div>\par
+            </div>\par
+\par
+            <!-- Export & Generate Controls -->\par
+            <div class="controls" style="margin-top: 2rem;">\par
+                <button id="export-podcast-btn" class="btn btn-success">\par
+                    \f0\'f0\f1\u376?\rquote\f0\'be EXPORT PODCAST \'f0\f1\u376?\rquote\f0\'be\par
+                </button>\par
+                <button id="generate-clips-btn" class="btn btn-primary">\par
+                    \'e2\f1\u339?\f0\'a8 GENERATE AI CLIPS \'e2\f1\u339?\f0\'a8\par
+                </button>\par
+            </div>\par
+        </section>\par
+\par
+        <!-- ============================================\par
+             SECTION 5: CLIPS GALLERY\par
+             ============================================ -->\par
+        <section id="clips-section" class="section hidden">\par
+            <h2>\'f0\f1\u376?\'8e\'9e\f0\'ef\'b8\'8f SOCIAL MEDIA CLIPS GALLERY \'f0\f1\u376?\'8e\'9e\f0\'ef\'b8\'8f</h2>\par
+            <p style="color: #00FFFF; margin-bottom: 1.5rem;">AI-generated clips optimized for each platform</p>\par
+            \par
+            <div class="grid">\par
+                <!-- TikTok Clips -->\par
+                <div class="card" style="border-color: #FF0000;">\par
+                    <h3 style="color: #FF0000;">\'f0\f1\u376?\'8e\f0\'b5 TIKTOK CLIPS</h3>\par
+                    <div id="tiktok-clips" style="max-height: 300px; overflow-y: auto;">\par
+                        <p style="text-align: center; color: #FFFF00;">\'f0\f1\u376?\'8e\f0\'ac No TikTok clips yet</p>\par
+                    </div>\par
+                    <button class="btn btn-danger" style="width: 100%; margin-top: 1rem;">\'f0\f1\u376?\ldblquote\f0\'a4 POST TO TIKTOK</button>\par
+                </div>\par
+\par
+                <!-- Instagram Reels -->\par
+                <div class="card" style="border-color: #FF00FF;">\par
+                    <h3 style="color: #FF00FF;">\'f0\f1\u376?\ldblquote\f0\'b8 INSTAGRAM REELS</h3>\par
+                    <div id="instagram-clips" style="max-height: 300px; overflow-y: auto;">\par
+                        <p style="text-align: center; color: #FFFF00;">\'f0\f1\u376?\'8e\f0\'ac No Instagram clips yet</p>\par
+                    </div>\par
+                    <button class="btn btn-secondary" style="width: 100%; margin-top: 1rem;">\'f0\f1\u376?\ldblquote\f0\'a4 POST TO INSTAGRAM</button>\par
+                </div>\par
+\par
+                <!-- YouTube Shorts -->\par
+                <div class="card" style="border-color: #FF0000;">\par
+                    <h3 style="color: #FF0000;">\'e2\f2\endash\f0\'b6\'ef\'b8\'8f YOUTUBE SHORTS</h3>\par
+                    <div id="youtube-clips" style="max-height: 300px; overflow-y: auto;">\par
+                        <p style="text-align: center; color: #FFFF00;">\'f0\f1\u376?\'8e\f0\'ac No YouTube clips yet</p>\par
+                    </div>\par
+                    <button class="btn btn-danger" style="width: 100%; margin-top: 1rem;">\'f0\f1\u376?\ldblquote\f0\'a4 POST TO YOUTUBE</button>\par
+                </div>\par
+            </div>\par
+\par
+            <!-- Post to All Platforms -->\par
+            <div class="controls" style="margin-top: 2rem;">\par
+                <button id="post-all-btn" class="btn btn-success" style="font-size: 1.1rem; padding: 1rem 2rem;">\par
+                    \'f0\f1\u376?\'9a\f0\'80 POST ALL TO PLATFORMS \'f0\f1\u376?\'9a\f0\'80\par
+                </button>\par
+                <button id="schedule-posts-btn" class="btn btn-primary">\par
+                    \'e2\'8f\'b0 SCHEDULE POSTS\par
+                </button>\par
+            </div>\par
+        </section>\par
+\par
+        <!-- ============================================\par
+             SECTION 6: ANALYTICS DASHBOARD\par
+             ============================================ -->\par
+        <section id="analytics-section" class="section hidden">\par
+            <h2>\'f0\f1\u376?\ldblquote\'8a REAL-TIME ANALYTICS MATRIX \f0\'f0\f1\u376?\ldblquote\'8a</h2>\par
+            <p style="color: #00FFFF; margin-bottom: 1.5rem;">Track your podcast performance in real-time</p>\par
+            \par
+            <div class="grid">\par
+                <div class="card">\par
+                    <h3>\f0\'f0\f1\u376?\'8e\f0\'af QUALITY SCORE</h3>\par
+                    <div style="font-size: 3rem; color: #00FF00; text-align: center; text-shadow: 0 0 20px #00FF00; font-weight: bold;">\par
+                        <span id="quality-score">--</span>%\par
+                    </div>\par
+                    <p style="text-align: center; color: #FFFF00; margin-top: 0.5rem;">Overall quality rating</p>\par
+                </div>\par
+\par
+                <div class="card">\par
+                    <h3>\'f0\f1\u376?\ldblquote\f0\'a1 BITRATE</h3>\par
+                    <div style="font-size: 2rem; color: #00FFFF; text-align: center; text-shadow: 0 0 20px #00FFFF; font-weight: bold;">\par
+                        <span id="analytics-bitrate">--</span>\par
+                    </div>\par
+                    <p style="text-align: center; color: #FFFF00; margin-top: 0.5rem;">Mbps - Data rate</p>\par
+                </div>\par
+\par
+                <div class="card">\par
+                    <h3>\'e2\f1\'9a\f0\'a1 PARTICIPANTS</h3>\par
+                    <div style="font-size: 2rem; color: #FFFF00; text-align: center; text-shadow: 0 0 20px #FFFF00; font-weight: bold;">\par
+                        <span id="analytics-participants">0</span>\par
+                    </div>\par
+                    <p style="text-align: center; color: #FFFF00; margin-top: 0.5rem;">Active speakers</p>\par
+                </div>\par
+\par
+                <div class="card">\par
+                    <h3>\'f0\f1\u376?\'8e\f0\'ac DURATION</h3>\par
+                    <div style="font-size: 2rem; color: #FF00FF; text-align: center; text-shadow: 0 0 20px #FF00FF; font-weight: bold;">\par
+                        <span id="analytics-duration">00:00:00</span>\par
+                    </div>\par
+                    <p style="text-align: center; color: #FFFF00; margin-top: 0.5rem;">Hours:Minutes:Seconds</p>\par
+                </div>\par
+            </div>\par
+\par
+            <!-- Detailed Analytics -->\par
+            <div style="margin-top: 2rem; background: rgba(0, 0, 0, 0.8); border: 2px solid #00FF00; padding: 1.5rem; border-radius: 8px; box-shadow: 0 0 30px #00FF00;">\par
+                <h3 style="color: #00FF00; margin-bottom: 1rem; text-transform: uppercase;">\'f0\f1\u376?\ldblquote\u710? DETAILED METRICS</h3>\par
+                <div id="detailed-analytics" style="color: #00FFFF; font-family: 'Courier New', monospace; max-height: 400px; overflow-y: auto; line-height: 1.8;">\par
+                    <p>\f0\'e2\'8f\'b3 Waiting for analytics data...</p>\par
+                    <p>\'f0\f1\u376?\ldblquote\'8a Frame rate monitoring</p>\par
+                    <p>\f0\'f0\f1\u376?\rdblquote\'8a Audio level tracking</p>\par
+                    <p>\f0\'f0\f1\u376?\u338?\f0\'90 Network stability</p>\par
+                    <p>\'e2\f1\'9a\f0\'a1 CPU usage</p>\par
+                </div>\par
+            </div>\par
+        </section>\par
+\par
+        <!-- ============================================\par
+             SECTION 7: SETTINGS & INFO\par
+             ============================================ -->\par
+        <section id="settings-section" class="section hidden">\par
+            <h2>\'e2\f1\'9a\f0\'99\'ef\'b8\'8f SETTINGS & INFORMATION \'e2\f1\'9a\f0\'99\'ef\'b8\'8f</h2>\par
+            \par
+            <div class="grid">\par
+                <div class="card">\par
+                    <h3>\'f0\f1\u376?\'8e\f0\'99\'ef\'b8\'8f PODCAST INFO</h3>\par
+                    <div id="podcast-info" style="color: #00FFFF;">\par
+                        <p>Name: <span style="color: #00FF00;">--</span></p>\par
+                        <p>Episodes: <span style="color: #00FF00;">0</span></p>\par
+                        <p>Total Duration: <span style="color: #00FF00;">0:00:00</span></p>\par
+                    </div>\par
+                </div>\par
+\par
+                <div class="card">\par
+                    <h3>\'f0\f1\u376?\rdblquote\f0\'90 ACCOUNT</h3>\par
+                    <div id="account-info" style="color: #00FFFF;">\par
+                        <p>Discord: <span id="discord-user" style="color: #00FF00;">Not logged in</span></p>\par
+                        <p>Status: <span id="account-status" style="color: #FFFF00;">Offline</span></p>\par
+                    </div>\par
+                    <button id="logout-btn" class="btn btn-danger" style="width: 100%; margin-top: 1rem;">\par
+                        \'f0\f1\u376?\'9a\f0\'aa LOGOUT\par
+                    </button>\par
+                </div>\par
+\par
+                <div class="card">\par
+                    <h3>\'f0\f1\u376?\ldblquote\f0\'9d ABOUT</h3>\par
+                    <div style="color: #00FFFF;">\par
+                        <p><strong>Discord Podcast Studio</strong></p>\par
+                        <p>Y2K Edition v1.0.0</p>\par
+                        <p>Made with \'e2\'9d\'a4\'ef\'b8\'8f for creators</p>\par
+                        <p style="margin-top: 1rem; font-size: 0.9rem;">\par
+                            Early 2000s aesthetic meets professional podcast tools\par
+                        </p>\par
+                    </div>\par
+                </div>\par
+            </div>\par
+        </section>\par
+\par
+    </div>\par
+\par
+    <!-- ============================================\par
+         FOOTER\par
+         ============================================ -->\par
+    <footer style="\par
+        text-align: center;\par
+        padding: 2rem 1rem;\par
+        color: #00FFFF;\par
+        border-top: 2px dashed #00FF00;\par
+        margin-top: 3rem;\par
+        font-size: 0.9rem;\par
+    ">\par
+        <p>\'f0\f1\u376?\'8e\f0\'99\'ef\'b8\'8f Discord Podcast Studio Y2K Edition \'f0\f1\u376?\'8e\f0\'99\'ef\'b8\'8f</p>\par
+        <p>Made for creators by creators | <a href="#" style="color: #00FF00; text-decoration: none;">Documentation</a> | <a href="#" style="color: #00FF00; text-decoration: none;">Support</a></p>\par
+        <p style="margin-top: 1rem; color: #FFFF00;">\'f0\f1\u376?\rquote\'9a Bringing Y2K vibes to modern podcasting \f0\'f0\f1\u376?\rquote\'9a</p>\par
+    </footer>\par
+\par
+    <!-- ============================================\par
+         SCRIPTS\par
+         ============================================ -->\par
+    <script src="\{\{ url_for('static', filename='js/main-y2k.js') \}\}"></script>\par
+    <script src="\{\{ url_for('static', filename='js/webrtc-client.js') \}\}"></script>\par
+    <script src="\{\{ url_for('static', filename='js/scene-editor.js') \}\}"></script>\par
+</body>\par
+</html>\f0\par
+}
+ 
